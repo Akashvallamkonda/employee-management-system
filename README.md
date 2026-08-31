@@ -135,9 +135,9 @@ employee-management-system/
 ```json
 POST /api/employees
 {
-  "firstName": "Akash",
-  "lastName": "Vallamkonda",
-  "email": "akash@example.com",
+  "firstName": "prakash",
+  "lastName": "v",
+  "email": "prakash@example.com",
   "phone": "9876543210",
   "designation": "Java Developer",
   "salary": 50000,
@@ -149,9 +149,9 @@ POST /api/employees
 ```json
 {
   "id": 1,
-  "firstName": "Akash",
-  "lastName": "Vallamkonda",
-  "email": "akash@example.com",
+  "firstName": "prakash",
+  "lastName": "v",
+  "email": "prakash@example.com",
   "designation": "Java Developer",
   "salary": 50000
 }
@@ -161,6 +161,6 @@ POST /api/employees
 
 ## Author
 
-**Akash Vallamkonda**
+**prakash v**
 - GitHub: [github.com/akashvallamkonda](https://github.com/akashvallamkonda)
 - LinkedIn: [linkedin.com/in/akashvallamkonda](https://linkedin.com/in/akashvallamkonda)
